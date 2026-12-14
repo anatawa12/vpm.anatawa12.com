@@ -8431,6 +8431,52 @@
           "zipSHA256": "09a7c0a7bb2d1a938ce1a66d9ac0813c0c89d1f00aec46b10265bdea7f21a905",
           "documentationUrl": "https://ndmf.nadena.dev",
           "changelogUrl": "https://github.com/bdunderscore/ndmf/releases/tag/1.15.1"
+        },
+        "1.15.2": {
+          "name": "nadena.dev.ndmf",
+          "displayName": "Non-Destructive Modular Framework",
+          "version": "1.15.2",
+          "unity": "2022.3",
+          "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
+          "vrchatVersion": "2022.1.1",
+          "author": {
+            "name": "bd_",
+            "email": "bd_@nadena.dev",
+            "url": "https://github.com/bdunderscore/ndmf"
+          },
+          "dependencies": {
+            "com.unity.collections": "2.1.4",
+            "com.unity.mathematics": "1.2.6",
+            "com.unity.modules.animation": "1.0.0"
+          },
+          "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.2/fa2f9cea8d0d225198c3594aa415a8ab94aa5e80d0d9efaa5201b9e6f4917e27.zip",
+          "repo": "https://vpm.nadena.dev/vpm.json",
+          "zipSHA256": "fa2f9cea8d0d225198c3594aa415a8ab94aa5e80d0d9efaa5201b9e6f4917e27",
+          "documentationUrl": "https://ndmf.nadena.dev",
+          "changelogUrl": "https://github.com/bdunderscore/ndmf/releases/tag/1.15.2"
+        },
+        "1.15.3": {
+          "name": "nadena.dev.ndmf",
+          "displayName": "Non-Destructive Modular Framework",
+          "version": "1.15.3",
+          "unity": "2022.3",
+          "description": "A framework for building non-destructive plugins for VRChat Avatar 3.0",
+          "vrchatVersion": "2022.1.1",
+          "author": {
+            "name": "bd_",
+            "email": "bd_@nadena.dev",
+            "url": "https://github.com/bdunderscore/ndmf"
+          },
+          "dependencies": {
+            "com.unity.collections": "2.1.4",
+            "com.unity.mathematics": "1.2.6",
+            "com.unity.modules.animation": "1.0.0"
+          },
+          "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.ndmf/1.15.3/522ca26f8bf10bf17e5603f583c27e7202df19be6bb0c25e5dcd41e5f3e2dd28.zip",
+          "repo": "https://vpm.nadena.dev/vpm.json",
+          "zipSHA256": "522ca26f8bf10bf17e5603f583c27e7202df19be6bb0c25e5dcd41e5f3e2dd28",
+          "documentationUrl": "https://ndmf.nadena.dev",
+          "changelogUrl": "https://github.com/bdunderscore/ndmf/releases/tag/1.15.3"
         }
       }
     },
