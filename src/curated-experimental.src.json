@@ -8962,6 +8962,36 @@
           "curated_extra": {
             "changed_reported": true
           }
+        },
+        "3.3.16": {
+          "version": "3.3.16",
+          "name": "net.ureishi.qvpen",
+          "displayName": "QvPen",
+          "unity": "2022.3",
+          "description": "VRChat World Pen.",
+          "changelogUrl": "https://github.com/ureishi/QvPen/wiki/Changelog",
+          "url": "https://github.com/ureishi/QvPen/releases/download/v3.3.16/net.ureishi.qvpen-3.3.16.zip",
+          "vpmDependencies": {
+            "com.vrchat.worlds": "^3.5.0"
+          },
+          "legacyFolders": {
+            "Assets\\QvPen": "0eeec8527d6948040915b97bddf0ba10"
+          }
+        },
+        "3.3.17": {
+          "version": "3.3.17",
+          "name": "net.ureishi.qvpen",
+          "displayName": "QvPen",
+          "unity": "2022.3",
+          "description": "VRChat World Pen.",
+          "changelogUrl": "https://github.com/ureishi/QvPen/wiki/Changelog",
+          "url": "https://github.com/ureishi/QvPen/releases/download/v3.3.17/net.ureishi.qvpen-3.3.17.zip",
+          "vpmDependencies": {
+            "com.vrchat.worlds": "^3.5.0"
+          },
+          "legacyFolders": {
+            "Assets\\QvPen": "0eeec8527d6948040915b97bddf0ba10"
+          }
         }
       }
     }
