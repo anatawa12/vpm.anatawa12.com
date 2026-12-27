@@ -7043,6 +7043,29 @@
           "zipSHA256": "ea6610f7599ee9a6466effa35c99acf6519e96af045c2afc7eee9e220e287732",
           "documentationUrl": "https://modular-avatar.nadena.dev/?lang=auto",
           "changelogUrl": "https://github.com/bdunderscore/modular-avatar/releases/tag/1.20.1"
+        },
+        "1.20.2": {
+          "name": "nadena.dev.modular-avatar",
+          "displayName": "Modular Avatar",
+          "version": "1.20.2",
+          "unity": "2022.3",
+          "description": "A suite of tools for assembling your avatar out of reusable components",
+          "author": {
+            "name": "bd_",
+            "email": "bd_@nadena.dev",
+            "url": "https://github.com/bdunderscore/modular-avatar"
+          },
+          "url": "https://packages.vpm.nadena.dev/repositories/nadena.dev/packages/nadena.dev.modular-avatar/1.20.2/2517586813309cd85df05dac5862abac8494cdaeec6f7c1b6cb1414455cdb3be.zip",
+          "repo": "https://vpm.nadena.dev/vpm.json",
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "2.0.0"
+          },
+          "vpmDependencies": {
+            "nadena.dev.ndmf": ">=1.15.0-beta.1 <2.0.0-a"
+          },
+          "zipSHA256": "2517586813309cd85df05dac5862abac8494cdaeec6f7c1b6cb1414455cdb3be",
+          "documentationUrl": "https://modular-avatar.nadena.dev/?lang=auto",
+          "changelogUrl": "https://github.com/bdunderscore/modular-avatar/releases/tag/1.20.2"
         }
       }
     },
